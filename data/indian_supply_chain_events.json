@@ -1,0 +1,123 @@
+{
+  "datasetName": "SatyaChain Indian Supply Chain Provenance Event Dataset",
+  "version": "1.0.0",
+  "context": "High-value Indian supply chains (CDSCO Pharma, GI-Tagged Tea & Saffron)",
+  "batches": [
+    {
+      "batchId": "IND-PHARMA-2026-001",
+      "productName": "Glargine Insulin Pen (100 IU/mL)",
+      "category": "Pharma",
+      "originLocation": "Genome Valley, Hyderabad, Telangana",
+      "mrpInr": 640,
+      "mfgDate": "2026-10-01",
+      "expiryDate": "2028-09-30",
+      "initialNotes": "Sterile formulation packed under WHO-GMP Line 4",
+      "metric": "Temp: 3.8C | CDSCO-MFG-TG-409",
+      "events": [
+        {
+          "role": "Inspector",
+          "stage": 1,
+          "location": "CDL Quality Testing Lab, Hyderabad",
+          "notes": "Potency, sterility & endotoxin checks passed (IP 2022)",
+          "metric": "Potency: 99.6% | Lab Ref: CDL-2026-881"
+        },
+        {
+          "role": "Distributor",
+          "stage": 2,
+          "location": "Bhiwandi Cold-Chain C&F Hub, Maharashtra",
+          "notes": "Reefer truck GPS & IoT logger maintained 2C-8C throughout NH-65 transit",
+          "metric": "Avg Temp: 4.1C | Humidity: 42% | Seal OK"
+        },
+        {
+          "role": "Retailer",
+          "stage": 3,
+          "location": "Jan Aushadhi & Apollo Pharmacy, Pune",
+          "notes": "Cold storage shelf verified; QR tamper seal intact at receiving",
+          "metric": "Shelf Temp: 4.5C | GST Inv: MH-99210"
+        }
+      ]
+    },
+    {
+      "batchId": "IND-GI-TEA-2026-042",
+      "productName": "Darjeeling First Flush Orthodox Tea (250g)",
+      "category": "GI Agri",
+      "originLocation": "Makaibari Estate, Kurseong, West Bengal",
+      "mrpInr": 1250,
+      "mfgDate": "2026-04-12",
+      "expiryDate": "2027-10-11",
+      "initialNotes": "Single-estate spring harvest; Tea Board GI Tag #001 verified",
+      "metric": "Moisture: 2.9% | GI-REG-WB-001",
+      "events": [
+        {
+          "role": "Inspector",
+          "stage": 1,
+          "location": "FSSAI & Tea Board Tasting Lab, Siliguri",
+          "notes": "Pesticide residue MRL compliant; organic NPOP certification attached",
+          "metric": "MRL: 0.00 ppm | FSSAI-10026031"
+        },
+        {
+          "role": "Distributor",
+          "stage": 2,
+          "location": "Okhla Logistics Park, New Delhi",
+          "notes": "Vacuum-sealed foil tins transferred to North India regional hub",
+          "metric": "Humidity: 35% | Waybill: DL-77412"
+        },
+        {
+          "role": "Retailer",
+          "stage": 3,
+          "location": "Indiranagar Organic Collective, Bengaluru",
+          "notes": "Received and shelved with consumer QR verification tag",
+          "metric": "Packs: 200 | Shelf OK"
+        },
+        {
+          "role": "Retailer",
+          "stage": 4,
+          "location": "Indiranagar Organic Collective, Bengaluru",
+          "notes": "Unit dispensed via UPI PoS checkout to end consumer",
+          "metric": "UPI Tx Verified | Batch Closed"
+        }
+      ]
+    },
+    {
+      "batchId": "IND-PHARMA-2026-999",
+      "productName": "Azithromycin 500mg Strip (10 Tabs)",
+      "category": "Pharma",
+      "originLocation": "Baddi Pharma Cluster, Himachal Pradesh",
+      "mrpInr": 119,
+      "mfgDate": "2026-09-10",
+      "expiryDate": "2028-09-09",
+      "initialNotes": "Manufactured at Unit-B, Solan Industrial Area",
+      "metric": "Batch Lot: HP-551 | CDSCO-HP-112",
+      "events": [
+        {
+          "role": "Distributor",
+          "stage": 2,
+          "location": "Ambala Regional Depot, Haryana",
+          "notes": "Transit log recorded abnormal warehouse heat spike",
+          "metric": "Peak Temp: 39.4C | Alert Triggered"
+        }
+      ],
+      "flagReason": "CDSCO Recall: Cold/ambient storage threshold exceeded (39.4C) during transit; suspected stability degradation."
+    },
+    {
+      "batchId": "IND-GI-SAFFRON-2026-108",
+      "productName": "Kashmiri Mongra Saffron GI-Grade (5g)",
+      "category": "GI Agri",
+      "originLocation": "Pampore Saffron Park, Pulwama, J&K",
+      "mrpInr": 1850,
+      "mfgDate": "2026-11-02",
+      "expiryDate": "2028-11-01",
+      "initialNotes": "Hand-harvested stigmas packed at IIKSTC Pampore",
+      "metric": "Crocin: 248 | GI-JK-2026",
+      "events": [
+        {
+          "role": "Inspector",
+          "stage": 1,
+          "location": "Spice Board & IIKSTC Quality Lab, Pampore",
+          "notes": "ISO 3632 Category I certified; zero artificial dye adulteration",
+          "metric": "Crocin: 248 | Safranal: 38 | Pass"
+        }
+      ]
+    }
+  ]
+}
