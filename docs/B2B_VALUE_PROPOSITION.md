@@ -10,7 +10,7 @@ High-value Indian supply chains face three structural trust gaps:
 
 ## 2. Value Proposition for Each B2B Partner
 
-| Stakeholder | Current Pain Point | How SatyaChain Solves It | Measurable Business Impact |
+| Stakeholder | Current Pain Point | How TrustChain Solves It | Measurable Business Impact |
 | :--- | :--- | :--- | :--- |
 | **Manufacturer / Farmer FPO** | Brand erosion, fake lookalikes, GI dilution | Mints an immutable digital batch passport at origin with unique QR code | Protects brand trust & unlocks export price premiums |
 | **Quality Lab / Regulator (CDSCO, FSSAI, NABL)** | Paper test reports & slow manual recall notices | Signs on-chain `QualityChecked` or triggers instant `flagBatch()` recall | Recall propagation drops from weeks to **seconds** |
@@ -22,5 +22,5 @@ High-value Indian supply chains face three structural trust gaps:
 
 ## 3. Why Blockchain (vs. Centralised Database)?
 - **No Single Owner:** In India, a manufacturer, a third-party NABL lab, a C&F distributor, and a retail pharmacy do not share one central ERP. A smart contract acts as a neutral, shared ledger.
-- **Role-Based Cryptographic Enforcement:** `SatyaProvenance.sol` enforces that a retailer cannot forge a CDSCO lab test, and a distributor cannot backdate manufacturing.
+- **Role-Based Cryptographic Enforcement:** `TrustChainProvenance.sol` enforces that a retailer cannot forge a CDSCO lab test, and a distributor cannot backdate manufacturing.
 - **Append-Only Audit Trail:** Historical checkpoints cannot be silently altered or deleted during regulatory audits.

@@ -1,8 +1,8 @@
 {
-  "contractName": "SatyaProvenance",
+  "contractName": "TrustChainProvenance",
   "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
   "chainId": 31337,
-  "deployedAt": "2026-11-30T16:37:13.791Z",
+  "deployedAt": "2026-12-03T04:54:22.491Z",
   "demoActors": [
     {
       "key": "admin",
@@ -130,7 +130,7 @@
         },
         {
           "indexed": false,
-          "internalType": "enum SatyaProvenance.Stage",
+          "internalType": "enum TrustChainProvenance.Stage",
           "name": "stage",
           "type": "uint8"
         },
@@ -161,7 +161,7 @@
         },
         {
           "indexed": false,
-          "internalType": "enum SatyaProvenance.Role",
+          "internalType": "enum TrustChainProvenance.Role",
           "name": "role",
           "type": "uint8"
         },
@@ -196,7 +196,7 @@
           "type": "address"
         },
         {
-          "internalType": "enum SatyaProvenance.Role",
+          "internalType": "enum TrustChainProvenance.Role",
           "name": "role",
           "type": "uint8"
         },
@@ -240,7 +240,7 @@
       "name": "getActor",
       "outputs": [
         {
-          "internalType": "enum SatyaProvenance.Role",
+          "internalType": "enum TrustChainProvenance.Role",
           "name": "role",
           "type": "uint8"
         },
@@ -319,7 +319,7 @@
               "type": "address"
             },
             {
-              "internalType": "enum SatyaProvenance.Stage",
+              "internalType": "enum TrustChainProvenance.Stage",
               "name": "stage",
               "type": "uint8"
             },
@@ -339,7 +339,7 @@
               "type": "string"
             }
           ],
-          "internalType": "struct SatyaProvenance.ProductBatch",
+          "internalType": "struct TrustChainProvenance.ProductBatch",
           "name": "",
           "type": "tuple"
         }
@@ -360,7 +360,7 @@
         {
           "components": [
             {
-              "internalType": "enum SatyaProvenance.Stage",
+              "internalType": "enum TrustChainProvenance.Stage",
               "name": "stage",
               "type": "uint8"
             },
@@ -375,7 +375,7 @@
               "type": "string"
             },
             {
-              "internalType": "enum SatyaProvenance.Role",
+              "internalType": "enum TrustChainProvenance.Role",
               "name": "actorRole",
               "type": "uint8"
             },
@@ -400,7 +400,7 @@
               "type": "uint256"
             }
           ],
-          "internalType": "struct SatyaProvenance.ProvenanceEvent[]",
+          "internalType": "struct TrustChainProvenance.ProvenanceEvent[]",
           "name": "",
           "type": "tuple[]"
         }
@@ -416,7 +416,7 @@
           "type": "string"
         },
         {
-          "internalType": "enum SatyaProvenance.Stage",
+          "internalType": "enum TrustChainProvenance.Stage",
           "name": "nextStage",
           "type": "uint8"
         },
@@ -515,7 +515,7 @@
           "type": "bool"
         },
         {
-          "internalType": "enum SatyaProvenance.Stage",
+          "internalType": "enum TrustChainProvenance.Stage",
           "name": "currentStage",
           "type": "uint8"
         },

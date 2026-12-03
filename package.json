@@ -1,7 +1,7 @@
 {
-  "name": "satyachain-provenance",
+  "name": "trustchain-provenance",
   "version": "1.0.0",
-  "description": "SatyaChain: Blockchain-Based Supply Chain Provenance System tailored for Indian Pharma & GI-Tagged Agri products",
+  "description": "TrustChain: Blockchain-Based Supply Chain Provenance System tailored for Indian Pharma & GI-Tagged Agri products",
   "scripts": {
     "node": "hardhat node",
     "compile": "hardhat compile",

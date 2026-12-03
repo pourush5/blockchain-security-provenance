@@ -1,5 +1,5 @@
 {
-  "datasetName": "SatyaChain Indian Supply Chain Provenance Event Dataset",
+  "datasetName": "TrustChain Indian Supply Chain Provenance Event Dataset",
   "version": "1.0.0",
   "context": "High-value Indian supply chains (CDSCO Pharma, GI-Tagged Tea & Saffron)",
   "batches": [

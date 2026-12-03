@@ -1,5 +1,5 @@
 import { ethers } from "ethers";
-import contractMeta from "../contracts/SatyaProvenance.json";
+import contractMeta from "../contracts/TrustChainProvenance.json";
 
 export const LOCAL_RPC_URL = "http://127.0.0.1:8545";
 

@@ -167,7 +167,7 @@ export default function App() {
 
       <footer className="footer">
         <div className="container">
-          SatyaChain Provenance PoC · Contract{" "}
+          TrustChain Provenance PoC · Contract{" "}
           <span className="mono">{meta.address}</span> · Built for Digital Transformation
           Project (Indian Context)
         </div>

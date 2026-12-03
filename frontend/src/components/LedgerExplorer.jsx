@@ -25,7 +25,7 @@ export default function LedgerExplorer({ batches, onInspectBatch, onRefresh, loa
             <Database size={20} color="#0f2942" /> On-Chain Batch Ledger ({filtered.length})
           </h2>
           <p className="card-subtitle" style={{ marginBottom: 0 }}>
-            Live view of every product batch stored on the SatyaProvenance smart contract
+            Live view of every product batch stored on the TrustChainProvenance smart contract
           </p>
         </div>
 

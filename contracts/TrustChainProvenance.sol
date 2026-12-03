@@ -2,13 +2,13 @@
 pragma solidity ^0.8.20;
 
 /**
- * @title SatyaProvenance
+ * @title TrustChainProvenance
  * @notice Blockchain-Based Supply Chain Provenance System tailored for the Indian context
  *         (Pharmaceuticals under CDSCO norms & GI-Tagged Agri products under FSSAI/GI norms).
  * @dev Keeps an immutable origin-to-consumer event trail per product batch so consumers
  *      can verify authenticity via QR code and B2B partners share a single source of truth.
  */
-contract SatyaProvenance {
+contract TrustChainProvenance {
     enum Role {
         None,
         Producer,    // Pharma Manufacturer / Farmer Producer Organisation (FPO)
