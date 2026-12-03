@@ -1,7 +1,7 @@
 const { expect } = require("chai");
 const { ethers } = require("hardhat");
 
-describe("SatyaProvenance", function () {
+describe("TrustChainProvenance", function () {
   let contract;
   let admin, producer, inspector, distributor, retailer, outsider;
 
@@ -26,7 +26,7 @@ describe("SatyaProvenance", function () {
     [admin, producer, inspector, distributor, retailer, outsider] =
       await ethers.getSigners();
 
-    const Factory = await ethers.getContractFactory("SatyaProvenance");
+    const Factory = await ethers.getContractFactory("TrustChainProvenance");
     contract = await Factory.deploy();
     await contract.waitForDeployment();
 

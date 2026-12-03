@@ -1,4 +1,4 @@
-# SatyaChain (सत्यचेन) — Blockchain-Based Supply Chain Provenance System
+# TrustChain — Blockchain-Based Supply Chain Provenance System
 
 > **Topic 5 — Digital Transformation Project (Indian Context)**  
 > Track high-value Indian products (**CDSCO-regulated Pharmaceuticals** & **GI-Tagged Agricultural Produce**) from origin to consumer to fight counterfeiting, enforce cold-chain accountability, and enable instant consumer QR verification.
@@ -12,7 +12,7 @@ Counterfeit medicines and adulterated Geographical Indication (GI) produce pose 
 - **Pharmaceuticals:** Fragmented distribution from manufacturing hubs (Hyderabad Genome Valley, Baddi HP) through C&F agents, stockists, and retail pharmacies creates blind spots for spurious drugs and cold-chain breaches.
 - **GI-Tagged & Organic Agri:** High-value Indian products like **Darjeeling First Flush Tea** and **Kashmiri Pampore Saffron** face origin spoofing and blending.
 
-**SatyaChain** provides a single, tamper-proof blockchain ledger shared across all partners, paired with an instant **no-app-required QR code verification portal** for Indian consumers.
+**TrustChain** provides a single, tamper-proof blockchain ledger shared across all partners, paired with an instant **no-app-required QR code verification portal** for Indian consumers.
 
 ---
 
@@ -20,14 +20,14 @@ Counterfeit medicines and adulterated Geographical Indication (GI) produce pose 
 
 ```mermaid
 flowchart LR
-    P["1. Producer / FPO\n(Hyderabad / Darjeeling / Pampore)"] -->|registerBatch| SC["SatyaProvenance.sol\n(Solidity Smart Contract)"]
+    P["1. Producer / FPO\n(Hyderabad / Darjeeling / Pampore)"] -->|registerBatch| SC["TrustChainProvenance.sol\n(Solidity Smart Contract)"]
     I["2. Inspector / Lab\n(CDSCO / FSSAI / NABL)"] -->|QualityChecked / flagBatch| SC
     D["3. Distributor\n(Cold-Chain C&F Hub)"] -->|InTransit + IoT Temp| SC
     R["4. Retailer\n(Pharmacy / Store)"] -->|AtRetailer / Sold| SC
     SC -->|verifyBatch & History| UI["React DApp + QR Code\n(Consumer & B2B Portal)"]
 ```
 
-### Smart Contract Roles & Stages (`contracts/SatyaProvenance.sol`)
+### Smart Contract Roles & Stages (`contracts/TrustChainProvenance.sol`)
 
 | Role | Authorised Action | Stage Logged |
 | :--- | :--- | :--- |
@@ -43,13 +43,13 @@ flowchart LR
 
 ```text
 ├── contracts/
-│   └── SatyaProvenance.sol              # Solidity smart contract (RBAC + lifecycle + QR verify)
+│   └── TrustChainProvenance.sol         # Solidity smart contract (RBAC + lifecycle + QR verify)
 ├── data/
 │   └── indian_supply_chain_events.json  # Self-built Indian pharma & GI agri event dataset
 ├── scripts/
 │   └── deploy-and-seed.js               # Deploys contract, assigns roles, seeds dataset, exports ABI
 ├── test/
-│   └── SatyaProvenance.test.js          # Hardhat unit tests (RBAC, lifecycle, recalls, fakes)
+│   └── TrustChainProvenance.test.js     # Hardhat unit tests (RBAC, lifecycle, recalls, fakes)
 ├── frontend/                            # React + Vite DApp (QR Verify, Partner Portal, Ledger, B2B Value)
 │   └── src/
 │       ├── components/
@@ -137,7 +137,7 @@ The deployment script automatically seeds 4 realistic batches from `data/indian_
 ---
 
 ## 7. Deliverables Checklist (Project Topic #5)
-- [x] **Smart contracts for key events:** `contracts/SatyaProvenance.sol` + Hardhat tests
+- [x] **Smart contracts for key events:** `contracts/TrustChainProvenance.sol` + Hardhat tests
 - [x] **Self-built event dataset:** `data/indian_supply_chain_events.json`
 - [x] **DApp web UI:** React + Vite + Ethers.js (`frontend/`)
 - [x] **QR verification for consumers:** Dynamic QR generation, URL deep-linking (`/?batch=...`), and counterfeit/recall detection

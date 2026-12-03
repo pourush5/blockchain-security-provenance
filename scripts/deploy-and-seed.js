@@ -14,14 +14,14 @@ async function main() {
   const [admin, producer, inspector, distributor, retailer] =
     await hre.ethers.getSigners();
 
-  console.log("Deploying SatyaProvenance with Regulator Admin:", admin.address);
+  console.log("Deploying TrustChainProvenance with Regulator Admin:", admin.address);
 
-  const Factory = await hre.ethers.getContractFactory("SatyaProvenance");
+  const Factory = await hre.ethers.getContractFactory("TrustChainProvenance");
   const contract = await Factory.deploy();
   await contract.waitForDeployment();
 
   const contractAddress = await contract.getAddress();
-  console.log("SatyaProvenance deployed at:", contractAddress);
+  console.log("TrustChainProvenance deployed at:", contractAddress);
 
   // Assign standard Indian supply-chain roles to local Hardhat accounts
   const roleAssignments = [
@@ -110,7 +110,7 @@ async function main() {
   }
 
   // Export contract ABI, address, and demo account directory to React frontend
-  const artifact = await hre.artifacts.readArtifact("SatyaProvenance");
+  const artifact = await hre.artifacts.readArtifact("TrustChainProvenance");
   const network = await hre.ethers.provider.getNetwork();
 
   const frontendContractsDir = path.join(
@@ -123,7 +123,7 @@ async function main() {
   fs.mkdirSync(frontendContractsDir, { recursive: true });
 
   const exportPayload = {
-    contractName: "SatyaProvenance",
+    contractName: "TrustChainProvenance",
     address: contractAddress,
     chainId: Number(network.chainId),
     deployedAt: new Date().toISOString(),
@@ -145,7 +145,7 @@ async function main() {
     abi: artifact.abi,
   };
 
-  const outFile = path.join(frontendContractsDir, "SatyaProvenance.json");
+  const outFile = path.join(frontendContractsDir, "TrustChainProvenance.json");
   fs.writeFileSync(outFile, JSON.stringify(exportPayload, null, 2));
   console.log("Exported ABI & deployment metadata to:", outFile);
 }

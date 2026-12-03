@@ -42,7 +42,7 @@ export default function ValueAndArchitecture({ contractAddress }) {
           <Layers size={20} color="#ea580c" /> Simple Architecture (Easy to Explain)
         </h2>
         <p className="card-subtitle">
-          How SatyaChain connects Indian manufacturers, regulators, distributors, and consumers
+          How TrustChain connects Indian manufacturers, regulators, distributors, and consumers
           on a single shared ledger
         </p>
 
@@ -95,7 +95,7 @@ export default function ValueAndArchitecture({ contractAddress }) {
           <div className="timeline-card">
             <strong>Smart Contract Layer</strong>
             <div style={{ fontSize: "0.84rem", color: "var(--text-muted)", marginTop: "4px" }}>
-              <code>SatyaProvenance.sol</code> (Solidity 0.8.20) deployed at{" "}
+              <code>TrustChainProvenance.sol</code> (Solidity 0.8.20) deployed at{" "}
               <span className="mono">{contractAddress}</span>. Enforces Role-Based Access
               Control (RBAC).
             </div>

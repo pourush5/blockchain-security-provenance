@@ -20,7 +20,7 @@ export default function Header({
             <ShieldCheck size={24} />
           </div>
           <div>
-            <h1 className="brand-title">SatyaChain · सत्यचेन</h1>
+            <h1 className="brand-title">TrustChain</h1>
             <p className="brand-subtitle">
               India Supply Chain Provenance (CDSCO Pharma &amp; GI-Tagged Agri)
             </p>
