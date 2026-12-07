@@ -110,7 +110,7 @@ export default function ValueAndArchitecture({ contractAddress }) {
           <div className="timeline-card">
             <strong>Consumer Trust Layer</strong>
             <div style={{ fontSize: "0.84rem", color: "var(--text-muted)", marginTop: "4px" }}>
-              Dynamic QR codes link directly to <code>verifyBatch()</code> — catching cloned,
+              Dynamic QR codes link directly to <code>verifyBatch()</code> - catching cloned,
               unregistered, or recalled batches immediately.
             </div>
           </div>

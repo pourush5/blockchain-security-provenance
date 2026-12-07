@@ -35,7 +35,7 @@ export function shortenAddress(addr) {
 
 export function formatTimestamp(unixSeconds) {
   const num = Number(unixSeconds);
-  if (!num) return "—";
+  if (!num) return "-";
   return new Date(num * 1000).toLocaleString("en-IN", {
     dateStyle: "medium",
     timeStyle: "short",

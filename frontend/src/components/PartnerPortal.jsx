@@ -158,7 +158,7 @@ export default function PartnerPortal({
       <div className="alert alert-info">
         <Factory size={20} style={{ flexShrink: 0, marginTop: "2px" }} />
         <div>
-          <strong>B2B Supply Chain Workbench</strong> — Currently acting as:{" "}
+          <strong>B2B Supply Chain Workbench</strong> - Currently acting as:{" "}
           <strong>
             {signerMode === "demo"
               ? selectedDemoActor?.roleLabel
@@ -419,7 +419,7 @@ export default function PartnerPortal({
                     .filter((b) => !b.isFlagged)
                     .map((b) => (
                       <option key={b.batchId} value={b.batchId}>
-                        {b.batchId} — {b.productName}
+                        {b.batchId} - {b.productName}
                       </option>
                     ))}
                 </select>

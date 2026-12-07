@@ -82,7 +82,7 @@ export default function ConsumerVerify({ initialBatchId, signerMode }) {
             <ShieldAlert size={34} />
             <div>
               <h3 style={{ margin: 0, fontSize: "1.1rem" }}>
-                COUNTERFEIT ALERT — Batch Not Found on Blockchain
+                COUNTERFEIT ALERT - Batch Not Found on Blockchain
               </h3>
               <p style={{ margin: "4px 0 0", fontSize: "0.88rem" }}>
                 Batch ID <strong className="mono">{result.batchId}</strong> has no verified origin
@@ -102,7 +102,7 @@ export default function ConsumerVerify({ initialBatchId, signerMode }) {
             <AlertTriangle size={34} />
             <div>
               <h3 style={{ margin: 0, fontSize: "1.1rem" }}>
-                RECALL WARNING — Batch Flagged by Regulator
+                RECALL WARNING - Batch Flagged by Regulator
               </h3>
               <p style={{ margin: "4px 0 0", fontSize: "0.88rem" }}>
                 <strong>Reason:</strong> {result.flagReason}
@@ -120,7 +120,7 @@ export default function ConsumerVerify({ initialBatchId, signerMode }) {
           <CheckCircle2 size={34} />
           <div>
             <h3 style={{ margin: 0, fontSize: "1.1rem" }}>
-              AUTHENTIC PRODUCT — Verified On-Chain Origin
+              AUTHENTIC PRODUCT - Verified On-Chain Origin
             </h3>
             <p style={{ margin: "4px 0 0", fontSize: "0.88rem" }}>
               Tracked across <strong>{result.history.length}</strong> immutable supply-chain
@@ -257,7 +257,7 @@ export default function ConsumerVerify({ initialBatchId, signerMode }) {
                 <QRCodeSVG value={qrUrl} size={132} includeMargin />
               </div>
               <div style={{ fontSize: "0.8rem", color: "var(--text-muted)" }}>
-                <strong>Pack QR Code</strong> — encodes verification URL for{" "}
+                <strong>Pack QR Code</strong> - encodes verification URL for{" "}
                 <span className="mono">{result.batchId}</span>
               </div>
             </div>
