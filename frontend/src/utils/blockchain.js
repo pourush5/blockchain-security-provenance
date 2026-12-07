@@ -43,11 +43,24 @@ export function formatTimestamp(unixSeconds) {
 }
 
 export async function getReadContract(useMetaMask = false) {
-  if (useMetaMask && typeof window !== "undefined" && window.ethereum) {
-    const provider = new ethers.BrowserProvider(window.ethereum);
-    return new ethers.Contract(contractMeta.address, contractMeta.abi, provider);
+  const provider =
+    useMetaMask && typeof window !== "undefined" && window.ethereum
+      ? new ethers.BrowserProvider(window.ethereum)
+      : new ethers.JsonRpcProvider(LOCAL_RPC_URL);
+
+  const [net, code] = await Promise.all([
+    provider.getNetwork(),
+    provider.getCode(contractMeta.address),
+  ]);
+
+  if (code === "0x") {
+    throw new Error(
+      `Smart contract not deployed at ${contractMeta.address} on Chain ${Number(
+        net.chainId
+      )}. Run "npm run deploy:local" (or switch MetaMask to Hardhat Local Chain 31337) and refresh.`
+    );
   }
-  const provider = new ethers.JsonRpcProvider(LOCAL_RPC_URL);
+
   return new ethers.Contract(contractMeta.address, contractMeta.abi, provider);
 }
 
