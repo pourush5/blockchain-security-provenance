@@ -2,7 +2,7 @@
   "contractName": "TrustChainProvenance",
   "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
   "chainId": 31337,
-  "deployedAt": "2026-12-03T04:54:22.491Z",
+  "deployedAt": "2026-12-08T08:04:26.246Z",
   "demoActors": [
     {
       "key": "admin",

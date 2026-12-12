@@ -21,3 +21,12 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Documentation, reports, and presentation decks (keep README.md only)
+docs/
+*.pdf
+*.pptx
+*.md
+!README.md
+Project_GitHub_URL.txt
+system_arch.png
